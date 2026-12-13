@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<network company="RotaSul">
+  <depot code="D1" daily_capacity="900"><name>Porto Alegre Norte</name><city>Porto Alegre</city></depot>
+  <depot code="D2" daily_capacity="700"><name>Porto Alegre Sul</name><city>Porto Alegre</city></depot>
+  <depot code="D3" daily_capacity="500"><name>Caxias do Sul</name><city>Caxias do Sul</city></depot>
+  <depot code="D4" daily_capacity="650"><name>Florianópolis</name><city>Florianópolis</city></depot>
+  <depot code="D5" daily_capacity="800"><name>Curitiba CIC</name><city>Curitiba</city></depot>
+</network>

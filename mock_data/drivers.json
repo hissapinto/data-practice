@@ -1,0 +1,605 @@
+{
+ "drivers": [
+  {
+   "driver_id": "M001",
+   "name": "Driver 1",
+   "depot": "D1",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2024-03-09"
+  },
+  {
+   "driver_id": "M002",
+   "name": "Driver 2",
+   "depot": "D2",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2025-03-06"
+  },
+  {
+   "driver_id": "M003",
+   "name": "Driver 3",
+   "depot": "D3",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2021-04-05"
+  },
+  {
+   "driver_id": "M004",
+   "name": "Driver 4",
+   "depot": "D4",
+   "vehicle": {
+    "type": "truck",
+    "capacity_kg": 4000
+   },
+   "hired_on": "2022-05-26"
+  },
+  {
+   "driver_id": "M005",
+   "name": "Driver 5",
+   "depot": "D5",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2023-04-30"
+  },
+  {
+   "driver_id": "M006",
+   "name": "Driver 6",
+   "depot": "D1",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2024-10-28"
+  },
+  {
+   "driver_id": "M007",
+   "name": "Driver 7",
+   "depot": "D2",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2024-10-19"
+  },
+  {
+   "driver_id": "M008",
+   "name": "Driver 8",
+   "depot": "D3",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2022-05-31"
+  },
+  {
+   "driver_id": "M009",
+   "name": "Driver 9",
+   "depot": "D4",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2025-08-11"
+  },
+  {
+   "driver_id": "M010",
+   "name": "Driver 10",
+   "depot": "D5",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2023-01-27"
+  },
+  {
+   "driver_id": "M011",
+   "name": "Driver 11",
+   "depot": "D1",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2023-05-17"
+  },
+  {
+   "driver_id": "M012",
+   "name": "Driver 12",
+   "depot": "D2",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2025-08-20"
+  },
+  {
+   "driver_id": "M013",
+   "name": "Driver 13",
+   "depot": "D3",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2022-08-03"
+  },
+  {
+   "driver_id": "M014",
+   "name": "Driver 14",
+   "depot": "D4",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2025-08-09"
+  },
+  {
+   "driver_id": "M015",
+   "name": "Driver 15",
+   "depot": "D5",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2024-12-28"
+  },
+  {
+   "driver_id": "M016",
+   "name": "Driver 16",
+   "depot": "D1",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2023-11-08"
+  },
+  {
+   "driver_id": "M017",
+   "name": "Driver 17",
+   "depot": "D2",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2021-08-29"
+  },
+  {
+   "driver_id": "M018",
+   "name": "Driver 18",
+   "depot": "D3",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2023-05-26"
+  },
+  {
+   "driver_id": "M019",
+   "name": "Driver 19",
+   "depot": "D4",
+   "vehicle": {
+    "type": "truck",
+    "capacity_kg": 4000
+   },
+   "hired_on": "2024-10-31"
+  },
+  {
+   "driver_id": "M020",
+   "name": "Driver 20",
+   "depot": "D5",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2023-12-06"
+  },
+  {
+   "driver_id": "M021",
+   "name": "Driver 21",
+   "depot": "D1",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2022-10-07"
+  },
+  {
+   "driver_id": "M022",
+   "name": "Driver 22",
+   "depot": "D2",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2022-02-25"
+  },
+  {
+   "driver_id": "M023",
+   "name": "Driver 23",
+   "depot": "D3",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2025-07-06"
+  },
+  {
+   "driver_id": "M024",
+   "name": "Driver 24",
+   "depot": "D4",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2024-03-22"
+  },
+  {
+   "driver_id": "M025",
+   "name": "Driver 25",
+   "depot": "D5",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2023-04-12"
+  },
+  {
+   "driver_id": "M026",
+   "name": "Driver 26",
+   "depot": "D1",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2021-01-07"
+  },
+  {
+   "driver_id": "M027",
+   "name": "Driver 27",
+   "depot": "D2",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2023-06-27"
+  },
+  {
+   "driver_id": "M028",
+   "name": "Driver 28",
+   "depot": "D3",
+   "vehicle": {
+    "type": "truck",
+    "capacity_kg": 4000
+   },
+   "hired_on": "2022-03-31"
+  },
+  {
+   "driver_id": "M029",
+   "name": "Driver 29",
+   "depot": "D4",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2025-05-17"
+  },
+  {
+   "driver_id": "M030",
+   "name": "Driver 30",
+   "depot": "D5",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2024-12-11"
+  },
+  {
+   "driver_id": "M031",
+   "name": "Driver 31",
+   "depot": "D1",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2023-03-16"
+  },
+  {
+   "driver_id": "M032",
+   "name": "Driver 32",
+   "depot": "D2",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2021-06-05"
+  },
+  {
+   "driver_id": "M033",
+   "name": "Driver 33",
+   "depot": "D3",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2023-11-09"
+  },
+  {
+   "driver_id": "M034",
+   "name": "Driver 34",
+   "depot": "D4",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2025-01-21"
+  },
+  {
+   "driver_id": "M035",
+   "name": "Driver 35",
+   "depot": "D5",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2021-07-03"
+  },
+  {
+   "driver_id": "M036",
+   "name": "Driver 36",
+   "depot": "D1",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2021-04-11"
+  },
+  {
+   "driver_id": "M037",
+   "name": "Driver 37",
+   "depot": "D2",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2022-01-19"
+  },
+  {
+   "driver_id": "M038",
+   "name": "Driver 38",
+   "depot": "D3",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2021-09-13"
+  },
+  {
+   "driver_id": "M039",
+   "name": "Driver 39",
+   "depot": "D4",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2023-09-06"
+  },
+  {
+   "driver_id": "M040",
+   "name": "Driver 40",
+   "depot": "D5",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2025-07-22"
+  },
+  {
+   "driver_id": "M041",
+   "name": "Driver 41",
+   "depot": "D1",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2023-01-28"
+  },
+  {
+   "driver_id": "M042",
+   "name": "Driver 42",
+   "depot": "D2",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2023-12-21"
+  },
+  {
+   "driver_id": "M043",
+   "name": "Driver 43",
+   "depot": "D3",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2023-08-13"
+  },
+  {
+   "driver_id": "M044",
+   "name": "Driver 44",
+   "depot": "D4",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2023-01-19"
+  },
+  {
+   "driver_id": "M045",
+   "name": "Driver 45",
+   "depot": "D5",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2024-11-05"
+  },
+  {
+   "driver_id": "M046",
+   "name": "Driver 46",
+   "depot": "D1",
+   "vehicle": {
+    "type": "truck",
+    "capacity_kg": 4000
+   },
+   "hired_on": "2021-06-14"
+  },
+  {
+   "driver_id": "M047",
+   "name": "Driver 47",
+   "depot": "D2",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2021-01-13"
+  },
+  {
+   "driver_id": "M048",
+   "name": "Driver 48",
+   "depot": "D3",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2024-02-17"
+  },
+  {
+   "driver_id": "M049",
+   "name": "Driver 49",
+   "depot": "D4",
+   "vehicle": {
+    "type": "truck",
+    "capacity_kg": 4000
+   },
+   "hired_on": "2021-06-07"
+  },
+  {
+   "driver_id": "M050",
+   "name": "Driver 50",
+   "depot": "D5",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2024-01-31"
+  },
+  {
+   "driver_id": "M051",
+   "name": "Driver 51",
+   "depot": "D1",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2023-04-01"
+  },
+  {
+   "driver_id": "M052",
+   "name": "Driver 52",
+   "depot": "D2",
+   "vehicle": {
+    "type": "truck",
+    "capacity_kg": 4000
+   },
+   "hired_on": "2025-05-26"
+  },
+  {
+   "driver_id": "M053",
+   "name": "Driver 53",
+   "depot": "D3",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2022-04-23"
+  },
+  {
+   "driver_id": "M054",
+   "name": "Driver 54",
+   "depot": "D4",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2021-09-05"
+  },
+  {
+   "driver_id": "M055",
+   "name": "Driver 55",
+   "depot": "D5",
+   "vehicle": {
+    "type": "truck",
+    "capacity_kg": 4000
+   },
+   "hired_on": "2022-02-22"
+  },
+  {
+   "driver_id": "M056",
+   "name": "Driver 56",
+   "depot": "D1",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2023-07-28"
+  },
+  {
+   "driver_id": "M057",
+   "name": "Driver 57",
+   "depot": "D2",
+   "vehicle": {
+    "type": "truck",
+    "capacity_kg": 4000
+   },
+   "hired_on": "2025-07-07"
+  },
+  {
+   "driver_id": "M058",
+   "name": "Driver 58",
+   "depot": "D3",
+   "vehicle": {
+    "type": "motorbike",
+    "capacity_kg": 60
+   },
+   "hired_on": "2023-12-27"
+  },
+  {
+   "driver_id": "M059",
+   "name": "Driver 59",
+   "depot": "D4",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2025-07-30"
+  },
+  {
+   "driver_id": "M060",
+   "name": "Driver 60",
+   "depot": "D5",
+   "vehicle": {
+    "type": "van",
+    "capacity_kg": 1200
+   },
+   "hired_on": "2022-11-30"
+  }
+ ],
+ "generated_at": "2026-07-01"
+}

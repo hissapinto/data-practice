@@ -1,0 +1,629 @@
+[
+ {
+  "sku": "P001",
+  "name": "Pain relief Plus 1",
+  "category": {
+   "main": "Medicines",
+   "sub": "Pain relief"
+  },
+  "supplier": "EMS S.A.",
+  "list_price": 37.54,
+  "unit_cost": 24.95,
+  "active": true,
+  "tags": [
+   "bestseller"
+  ]
+ },
+ {
+  "sku": "P002",
+  "name": "Pain relief Max 2",
+  "category": {
+   "main": "Medicines",
+   "sub": "Pain relief"
+  },
+  "supplier": "Aché Laboratórios",
+  "list_price": 35.01,
+  "unit_cost": 16.58,
+  "active": true,
+  "tags": [
+   "generic"
+  ]
+ },
+ {
+  "sku": "P003",
+  "name": "Pain relief Kids 3",
+  "category": {
+   "main": "Medicines",
+   "sub": "Pain relief"
+  },
+  "supplier": "Eurofarma Laboratórios",
+  "list_price": 44.2,
+  "unit_cost": 28.58,
+  "active": true,
+  "tags": [
+   "generic",
+   "bestseller"
+  ]
+ },
+ {
+  "sku": "P004",
+  "name": "Pain relief Forte 4",
+  "category": {
+   "main": "Medicines",
+   "sub": "Pain relief"
+  },
+  "supplier": "EMS S.A.",
+  "list_price": 16.23,
+  "unit_cost": 9.13,
+  "active": true,
+  "tags": [
+   "eco",
+   "new"
+  ]
+ },
+ {
+  "sku": "P005",
+  "name": "Allergy Plus 5",
+  "category": {
+   "main": "Medicines",
+   "sub": "Allergy"
+  },
+  "supplier": "EMS S.A.",
+  "list_price": 24.24,
+  "unit_cost": 14.81,
+  "active": true,
+  "tags": []
+ },
+ {
+  "sku": "P006",
+  "name": "Allergy Max 6",
+  "category": {
+   "main": "Medicines",
+   "sub": "Allergy"
+  },
+  "supplier": "EMS S.A.",
+  "list_price": 39.15,
+  "unit_cost": 21.96,
+  "active": false,
+  "tags": [
+   "bestseller",
+   "generic"
+  ]
+ },
+ {
+  "sku": "P007",
+  "name": "Allergy Kids 7",
+  "category": {
+   "main": "Medicines",
+   "sub": "Allergy"
+  },
+  "supplier": "Eurofarma Laboratórios",
+  "list_price": 19.5,
+  "unit_cost": 9.09,
+  "active": true,
+  "tags": []
+ },
+ {
+  "sku": "P008",
+  "name": "Allergy Forte 8",
+  "category": {
+   "main": "Medicines",
+   "sub": "Allergy"
+  },
+  "supplier": "EMS S.A.",
+  "list_price": 39.31,
+  "unit_cost": 23.9,
+  "active": true,
+  "tags": [
+   "eco"
+  ]
+ },
+ {
+  "sku": "P009",
+  "name": "Cold and flu Plus 9",
+  "category": {
+   "main": "Medicines",
+   "sub": "Cold and flu"
+  },
+  "supplier": "Eurofarma Laboratórios",
+  "list_price": 37.02,
+  "unit_cost": 25.64,
+  "active": true,
+  "tags": [
+   "eco",
+   "new"
+  ]
+ },
+ {
+  "sku": "P010",
+  "name": "Cold and flu Max 10",
+  "category": {
+   "main": "Medicines",
+   "sub": "Cold and flu"
+  },
+  "supplier": "Eurofarma Laboratórios",
+  "list_price": 41.47,
+  "unit_cost": 26.73,
+  "active": true,
+  "tags": [
+   "new"
+  ]
+ },
+ {
+  "sku": "P011",
+  "name": "Cold and flu Kids 11",
+  "category": {
+   "main": "Medicines",
+   "sub": "Cold and flu"
+  },
+  "supplier": "Aché Laboratórios",
+  "list_price": 18.42,
+  "unit_cost": 8.49,
+  "active": true,
+  "tags": [
+   "bestseller"
+  ]
+ },
+ {
+  "sku": "P012",
+  "name": "Cold and flu Forte 12",
+  "category": {
+   "main": "Medicines",
+   "sub": "Cold and flu"
+  },
+  "supplier": "Eurofarma Laboratórios",
+  "list_price": 17.09,
+  "unit_cost": 10.61,
+  "active": true,
+  "tags": [
+   "new"
+  ]
+ },
+ {
+  "sku": "P013",
+  "name": "Multivitamins Plus 13",
+  "category": {
+   "main": "Vitamins",
+   "sub": "Multivitamins"
+  },
+  "supplier": "Aché Laboratórios",
+  "list_price": 73.41,
+  "unit_cost": 39.01,
+  "active": true,
+  "tags": [
+   "imported"
+  ]
+ },
+ {
+  "sku": "P014",
+  "name": "Multivitamins Max 14",
+  "category": {
+   "main": "Vitamins",
+   "sub": "Multivitamins"
+  },
+  "supplier": "Eurofarma Laboratórios",
+  "list_price": 49.08,
+  "unit_cost": 27.85,
+  "active": true,
+  "tags": [
+   "generic",
+   "imported"
+  ]
+ },
+ {
+  "sku": "P015",
+  "name": "Multivitamins Kids 15",
+  "category": {
+   "main": "Vitamins",
+   "sub": "Multivitamins"
+  },
+  "supplier": "EMS S.A.",
+  "list_price": 37.32,
+  "unit_cost": 21.23,
+  "active": true,
+  "tags": [
+   "bestseller"
+  ]
+ },
+ {
+  "sku": "P016",
+  "name": "Multivitamins Forte 16",
+  "category": {
+   "main": "Vitamins",
+   "sub": "Multivitamins"
+  },
+  "supplier": "Hypera Pharma",
+  "list_price": 39.75,
+  "unit_cost": 24.54,
+  "active": true,
+  "tags": []
+ },
+ {
+  "sku": "P017",
+  "name": "Vitamin C Plus 17",
+  "category": {
+   "main": "Vitamins",
+   "sub": "Vitamin C"
+  },
+  "supplier": "EMS S.A.",
+  "list_price": 53.41,
+  "unit_cost": 33.38,
+  "active": true,
+  "tags": []
+ },
+ {
+  "sku": "P018",
+  "name": "Vitamin C Max 18",
+  "category": {
+   "main": "Vitamins",
+   "sub": "Vitamin C"
+  },
+  "supplier": "Aché Laboratórios",
+  "list_price": 45.3,
+  "unit_cost": 29.81,
+  "active": false,
+  "tags": [
+   "imported",
+   "eco"
+  ]
+ },
+ {
+  "sku": "P019",
+  "name": "Vitamin C Kids 19",
+  "category": {
+   "main": "Vitamins",
+   "sub": "Vitamin C"
+  },
+  "supplier": "EMS S.A.",
+  "list_price": 77.31,
+  "unit_cost": 40.36,
+  "active": true,
+  "tags": [
+   "new",
+   "bestseller"
+  ]
+ },
+ {
+  "sku": "P020",
+  "name": "Vitamin C Forte 20",
+  "category": {
+   "main": "Vitamins",
+   "sub": "Vitamin C"
+  },
+  "supplier": "Hypera Pharma",
+  "list_price": 69.36,
+  "unit_cost": 33.64,
+  "active": true,
+  "tags": [
+   "bestseller"
+  ]
+ },
+ {
+  "sku": "P021",
+  "name": "Vitamin D Plus 21",
+  "category": {
+   "main": "Vitamins",
+   "sub": "Vitamin D"
+  },
+  "supplier": "Aché Laboratórios",
+  "list_price": 37.99,
+  "unit_cost": 24.57,
+  "active": true,
+  "tags": [
+   "eco",
+   "imported"
+  ]
+ },
+ {
+  "sku": "P022",
+  "name": "Vitamin D Max 22",
+  "category": {
+   "main": "Vitamins",
+   "sub": "Vitamin D"
+  },
+  "supplier": "Eurofarma Laboratórios",
+  "list_price": 68.22,
+  "unit_cost": 42.73,
+  "active": true,
+  "tags": []
+ },
+ {
+  "sku": "P023",
+  "name": "Vitamin D Kids 23",
+  "category": {
+   "main": "Vitamins",
+   "sub": "Vitamin D"
+  },
+  "supplier": "EMS S.A.",
+  "list_price": 75.75,
+  "unit_cost": 44.86,
+  "active": true,
+  "tags": [
+   "bestseller"
+  ]
+ },
+ {
+  "sku": "P024",
+  "name": "Vitamin D Forte 24",
+  "category": {
+   "main": "Vitamins",
+   "sub": "Vitamin D"
+  },
+  "supplier": "Eurofarma Laboratórios",
+  "list_price": 34.09,
+  "unit_cost": 16.32,
+  "active": true,
+  "tags": [
+   "imported"
+  ]
+ },
+ {
+  "sku": "P025",
+  "name": "Skin care Plus 25",
+  "category": {
+   "main": "Personal care",
+   "sub": "Skin care"
+  },
+  "supplier": "Natura Cosméticos",
+  "list_price": 51.76,
+  "unit_cost": 30.61,
+  "active": true,
+  "tags": [
+   "generic"
+  ]
+ },
+ {
+  "sku": "P026",
+  "name": "Skin care Max 26",
+  "category": {
+   "main": "Personal care",
+   "sub": "Skin care"
+  },
+  "supplier": "Natura Cosméticos",
+  "list_price": 57.07,
+  "unit_cost": 34.74,
+  "active": true,
+  "tags": [
+   "new"
+  ]
+ },
+ {
+  "sku": "P027",
+  "name": "Skin care Kids 27",
+  "category": {
+   "main": "Personal care",
+   "sub": "Skin care"
+  },
+  "supplier": "Hypera Pharma",
+  "list_price": 45.45,
+  "unit_cost": 23.91,
+  "active": true,
+  "tags": []
+ },
+ {
+  "sku": "P028",
+  "name": "Skin care Forte 28",
+  "category": {
+   "main": "Personal care",
+   "sub": "Skin care"
+  },
+  "supplier": "Hypera Pharma",
+  "list_price": 16.69,
+  "unit_cost": 9.33,
+  "active": true,
+  "tags": [
+   "imported"
+  ]
+ },
+ {
+  "sku": "P029",
+  "name": "Hair care Plus 29",
+  "category": {
+   "main": "Personal care",
+   "sub": "Hair care"
+  },
+  "supplier": "Natura Cosméticos",
+  "list_price": 26.8,
+  "unit_cost": 17.78,
+  "active": true,
+  "tags": []
+ },
+ {
+  "sku": "P030",
+  "name": "Hair care Max 30",
+  "category": {
+   "main": "Personal care",
+   "sub": "Hair care"
+  },
+  "supplier": "Hypera Pharma",
+  "list_price": 27.87,
+  "unit_cost": 12.95,
+  "active": true,
+  "tags": [
+   "imported"
+  ]
+ },
+ {
+  "sku": "P031",
+  "name": "Hair care Kids 31",
+  "category": {
+   "main": "Personal care",
+   "sub": "Hair care"
+  },
+  "supplier": "Natura Cosméticos",
+  "list_price": 30.48,
+  "unit_cost": 18.76,
+  "active": true,
+  "tags": [
+   "imported",
+   "bestseller"
+  ]
+ },
+ {
+  "sku": "P032",
+  "name": "Hair care Forte 32",
+  "category": {
+   "main": "Personal care",
+   "sub": "Hair care"
+  },
+  "supplier": "Natura Cosméticos",
+  "list_price": 45.64,
+  "unit_cost": 29.48,
+  "active": true,
+  "tags": []
+ },
+ {
+  "sku": "P033",
+  "name": "Oral care Plus 33",
+  "category": {
+   "main": "Personal care",
+   "sub": "Oral care"
+  },
+  "supplier": "Natura Cosméticos",
+  "list_price": 51.54,
+  "unit_cost": 33.68,
+  "active": true,
+  "tags": [
+   "generic"
+  ]
+ },
+ {
+  "sku": "P034",
+  "name": "Oral care Max 34",
+  "category": {
+   "main": "Personal care",
+   "sub": "Oral care"
+  },
+  "supplier": "Hypera Pharma",
+  "list_price": 24.18,
+  "unit_cost": 11.02,
+  "active": true,
+  "tags": [
+   "new"
+  ]
+ },
+ {
+  "sku": "P035",
+  "name": "Oral care Kids 35",
+  "category": {
+   "main": "Personal care",
+   "sub": "Oral care"
+  },
+  "supplier": "Hypera Pharma",
+  "list_price": 19.95,
+  "unit_cost": 11.28,
+  "active": true,
+  "tags": [
+   "eco",
+   "generic"
+  ]
+ },
+ {
+  "sku": "P036",
+  "name": "Oral care Forte 36",
+  "category": {
+   "main": "Personal care",
+   "sub": "Oral care"
+  },
+  "supplier": "Hypera Pharma",
+  "list_price": 23.87,
+  "unit_cost": 13.73,
+  "active": true,
+  "tags": [
+   "bestseller",
+   "generic"
+  ]
+ },
+ {
+  "sku": "P037",
+  "name": "Diapers Plus 37",
+  "category": {
+   "main": "Baby",
+   "sub": "Diapers"
+  },
+  "supplier": "Kimberly-Clark Brasil",
+  "list_price": 42.18,
+  "unit_cost": 23.69,
+  "active": true,
+  "tags": [
+   "imported"
+  ]
+ },
+ {
+  "sku": "P038",
+  "name": "Diapers Max 38",
+  "category": {
+   "main": "Baby",
+   "sub": "Diapers"
+  },
+  "supplier": "Kimberly-Clark Brasil",
+  "list_price": 60.48,
+  "unit_cost": 31.77,
+  "active": true,
+  "tags": [
+   "imported",
+   "bestseller"
+  ]
+ },
+ {
+  "sku": "P039",
+  "name": "Diapers Kids 39",
+  "category": {
+   "main": "Baby",
+   "sub": "Diapers"
+  },
+  "supplier": "Kimberly-Clark Brasil",
+  "list_price": 80.42,
+  "unit_cost": 37.95,
+  "active": true,
+  "tags": [
+   "eco"
+  ]
+ },
+ {
+  "sku": "P040",
+  "name": "Baby food Plus 40",
+  "category": {
+   "main": "Baby",
+   "sub": "Baby food"
+  },
+  "supplier": "Kimberly-Clark Brasil",
+  "list_price": 39.44,
+  "unit_cost": 27.23,
+  "active": true,
+  "tags": [
+   "generic"
+  ]
+ },
+ {
+  "sku": "P041",
+  "name": "Baby food Max 41",
+  "category": {
+   "main": "Baby",
+   "sub": "Baby food"
+  },
+  "supplier": "Kimberly-Clark Brasil",
+  "list_price": 102.69,
+  "unit_cost": 53.04,
+  "active": true,
+  "tags": [
+   "new"
+  ]
+ },
+ {
+  "sku": "P042",
+  "name": "Baby food Kids 42",
+  "category": {
+   "main": "Baby",
+   "sub": "Baby food"
+  },
+  "supplier": "Kimberly-Clark Brasil",
+  "list_price": 107.53,
+  "unit_cost": 69.32,
+  "active": true,
+  "tags": [
+   "generic",
+   "imported"
+  ]
+ }
+]

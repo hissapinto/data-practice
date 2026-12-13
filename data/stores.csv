@@ -1,0 +1,14 @@
+store_id,store_name,city,state,opened_on,size_m2,manager
+S01,FarmaBem Paulista,São Paulo,SP,2018-03-10,320.0,Marina Costa
+S02,FarmaBem Pinheiros,Sao Paulo,SP,2019-07-01,280.0,Rafael Lima
+S03,FarmaBem Moema,sao paulo ,SP,2020-02-15,250.0,Juliana Reis
+S04,FarmaBem Campinas Centro,Campinas,SP,2017-11-20,400.0,Pedro Alves
+S05,FarmaBem Santos Gonzaga,Santos,SP,2021-05-05,220.0,Ana Souza
+S06,FarmaBem Copacabana,Rio de Janeiro,RJ,2016-08-30,360.0,Lucas Martins
+S07,FarmaBem Barra,Rio de Janeiro,RJ,2022-01-10,300.0,Camila Rocha
+S08,FarmaBem Savassi,Belo Horizonte,MG,2019-04-22,270.0,Bruno Dias
+S09,FarmaBem Boa Viagem,Recife,PE,2023-03-01,240.0,Fernanda Melo
+S10,FarmaBem Batel,Curitiba,PR,2020-09-14,,Thiago Nunes
+S11,FarmaBem Asa Sul,Brasília,DF,2021-12-01,310.0,Patrícia Gomes
+S12,FarmaBem Moinhos,Porto Alegre,RS,2024-06-17,230.0,Gustavo Pires
+S07,FarmaBem Barra,Rio de Janeiro,RJ,2022-01-10,300.0,Camila Rocha
