@@ -18,7 +18,7 @@ In the exercise notebooks, the hint and the expected answer of each exercise are
 
 ## Setup
 
-You need Python and Jupyter; Spark is optional.
+You need Python and JupyterLab; Spark is optional.
 
 **On macOS** (Python from Homebrew), `pip install` outside a virtual environment fails with `externally-managed-environment`. Create one inside this folder, once:
 
@@ -28,10 +28,10 @@ python3 -m venv .venv
 source .venv/bin/activate          # the prompt now starts with (.venv)
 python -m pip install --upgrade pip
 python -m pip install pandas numpy lxml jupyter matplotlib scikit-learn pyarrow requests
-jupyter notebook                   # start with 01_farmabem_exercises.ipynb
+jupyter lab                        # start with 01_farmabem_exercises.ipynb
 ```
 
-Every time you open a new Terminal, run `source .venv/bin/activate` again before `jupyter notebook`. Inside the environment, `python` and `pip` work without the 3.
+Every time you open a new Terminal, run `source .venv/bin/activate` again before `jupyter lab`. Inside the environment, `python` and `pip` work without the 3.
 
 **PySpark (optional backup):** `brew install openjdk@17`, follow the `brew` message to link it (or `export JAVA_HOME=$(brew --prefix openjdk@17)`), then `python -m pip install pyspark` with the environment active.
 
@@ -43,7 +43,7 @@ from pyspark.sql import SparkSession
 spark = SparkSession.builder.getOrCreate(); print(spark.version, pandas.__version__)
 ```
 
-To send code **and outputs** at the end: run the notebook top to bottom (Kernel → Restart & Run All), then
+To send code **and outputs** at the end: run the notebook top to bottom (Kernel → Restart Kernel and Run All Cells), then
 `jupyter nbconvert --to html 01_farmabem_exercises.ipynb` and attach the `.ipynb` and the `.html`.
 
 ## Suggested order
