@@ -12,6 +12,7 @@ Practice notebooks for live data exercises and online coding tests: several stru
 | `04_real_apis.ipynb` | **Real public APIs** (needs internet): Brazilian holidays (BrasilAPI), geocoding and historical weather (Open-Meteo), and GitHub with pagination and rate limits. Enriches FarmaBem with real data | 2–3 h |
 | `05_pyspark_track.ipynb` | **Optional, after pandas and SQL.** 20 exercises redoing FarmaBem in PySpark: reading with schemas, the 9 cleaning rules, nested JSON and XML, broadcast and anti joins, pivot, window functions, Spark SQL, plans, caching, Parquet partitions, UDFs, and a short case. Results match the pandas answers | 4–5 h |
 | `06_data_structures.ipynb` | 20 problems on data structures, from building each one to using it under a time limit: stacks, queues, hash maps, linked lists, trees and BSTs, heaps, graphs (BFS, topological sort, Dijkstra), tries, union-find | 6–8 h |
+| `07_sql_optimisation.ipynb` | 12 exercises on making SQL fast on a 400,000-row SQLite database: reading query plans, indexes (composite, expression, covering), sargable filters, aggregating before joins, correlated subqueries, join duplicates, `NOT IN` and `NULL`, top-N, keyset pagination, and a long-statement dashboard query | 3–4 h |
 | `solutions/` | Solutions with **explanations** for every notebook. Open only after trying. | |
 | `data/`, `mock_data/` | The files the notebooks read | |
 
@@ -49,39 +50,43 @@ To send code **and outputs** at the end: run the notebook top to bottom (Kernel 
 
 ## Suggested order
 
-| Day | Do |
-|---|---|
-| 1 | Level 0 (pandas and SQL warm-up) and Level 1 (formats). HackerRank 1–4 |
-| 2 | Level 2 (data quality) and Level 3, exercises 3.1–3.8. HackerRank 5–8 |
-| 3 | Level 3, exercises 3.9–3.15, and Level 4, exercises 4.1–4.6. HackerRank 9–12 |
-| 4 | Level 4, exercises 4.7–4.12, and Level 5. HackerRank 13–19 |
-| 5 | `04_real_apis.ipynb` (after Level 2 of FarmaBem) |
-| 6 (optional) | Level 6 of FarmaBem (Parquet and modelling), mainly for online coding tests |
-| 7 (optional) | `05_pyspark_track`, only once pandas and SQL feel easy |
-| Alongside 02 | `06_data_structures`, a few problems a day, together with the data structures chapter of `estudo/study_guide.pdf` |
-| Day before | The 60-minute mock, timed, then compare with its solutions |
+The **priority** is the four areas of a practical data assessment and the coding problems. Foundations come after, as a deeper pass. `estudo/study_checklist.html` has the same order as a checklist with links.
 
-From Level 3 on, time yourself and **speak in English** as you work, as you will in the interview.
+| Order | Area | Do |
+|---|---|---|
+| 1 | ★ Data exploration and quality (different sources) | `01` 1.1–1.8, 2.1–2.6, and 4.8 (analysing existing code) |
+| 2 | ★ Joins and non-perfect matches | `01` 1.6, 2.3, 2.6, 3.1, then 4.4, 4.5, 4.9 |
+| 3 | ★ Feature engineering and APIs | `01` 4.6, 4.10, then `04_real_apis` |
+| 4 | ★ SQL optimisation | `01` 4.7, then `07_sql_optimisation` 1–12 |
+| 5 | ★ HackerRank | `02`: data problems 14, 18, 19 first, then 1–17, then Part 2 (20–29) |
+| 6 | Simulate | `03_mock_interview_60min`, timed; `01` 5.1 and 5.4 |
+| 7 | Foundations in depth | `01` Level 0, 3.2–3.15, 4.1–4.3; `06_data_structures` |
+| Optional | Extras | `01` 4.11, 4.12, 5.2, 5.3, 5.5, Level 6; `05_pyspark_track` |
+| Day before | Hand-in check | Restart and run all, export with `nbconvert` |
+
+From step 1 on, time yourself and **speak in English** as you work, as you will in the interview.
 
 ## What could be asked, and where it is practised
 
+★ marks the priority areas.
+
 | Topic | Exercises |
 |---|---|
-| Reading CSV, JSON, JSON Lines, XML, API-style nested JSON | 1.1–1.8, M1 |
+| ★ Reading CSV, JSON, JSON Lines, XML, API-style nested JSON | 1.1–1.8, M1 |
 | Remembering pandas basics (select, filter, sort, new columns) | 0.1–0.8 |
 | Remembering SQL basics (SELECT, WHERE, GROUP BY, HAVING) | 0.9–0.12 |
-| Data exploration and profiling | 2.1, 2.2, M1 |
-| Data quality: duplicates, types, formats, missing values, outliers, inconsistencies between files | 2.2–2.6, 2.2b, M1–M2 |
-| Joining several DataFrames safely (`validate`, row counts) | 3.1, 3.2, 4.5, M3 |
-| Non-perfect matches (normalising, fuzzy matching, nearest-time joins) | 4.4, 4.9, M5 |
+| ★ Data exploration and profiling | 2.1, 2.2, M1 |
+| ★ Data quality: duplicates, types, formats, missing values, outliers, inconsistencies between files | 2.2–2.6, 2.2b, M1–M2 |
+| ★ Joining several DataFrames safely (`validate`, row counts) | 1.6, 2.3, 2.6, 3.1, 3.2, 4.5, M3 |
+| ★ Non-perfect matches (normalising, fuzzy matching, nearest-time joins) | 4.4, 4.9, M5 |
 | groupby, pivot, melt, ranking, shares | 3.1–3.5, 3.13 |
 | SQL joins, CTEs, window functions (ROW_NUMBER, LAG, running totals), CASE, anti-joins | 3.6–3.12, M4 |
 | Time series: monthly growth, weekdays, resampling, rolling windows, interval joins | 3.14, 4.1–4.3 |
 | Text and regular expressions | 3.15, HackerRank 15 |
-| Feature engineering without leakage | 4.6, M7 |
-| Working with APIs (pagination, retries, caching, JSON) | 1.8, 4.10 (simulated); A1–C2 in `04_real_apis` (real) |
-| Optimising SQL queries and reading query plans | 4.7 |
-| Analysing and fixing existing code | 4.8 |
+| ★ Feature engineering without leakage | 4.6, M7, HackerRank 29 |
+| ★ Working with APIs (pagination, retries, caching, JSON) | 1.8, 4.10 (simulated); A1–C2 in `04_real_apis` (real) |
+| ★ Optimising SQL queries and reading query plans | 4.7; `07_sql_optimisation` 1–12 |
+| ★ Analysing and fixing existing code | 4.8 |
 | Performance and scale: vectorising, chunks, memory, PySpark, shuffles | 2.7, 4.12, 5.2, 5.5; `05_pyspark_track` S5 |
 | PySpark from reading to windows and Spark SQL | `05_pyspark_track` S0–S6 |
 | Data structures: stack, queue, hash map, linked list, tree/BST, heap, graph, trie, union-find | `06_data_structures` 1–20 |
@@ -94,7 +99,7 @@ From Level 3 on, time yourself and **speak in English** as you work, as you will
 | Probability (binomial) | 6.11 |
 | Explaining the method and writing a recommendation | 5.1, M8 |
 | Charts and sending outputs | 5.4, M8 |
-| Algorithms and data structures (HackerRank) | HackerRank 1–19 |
+| ★ Algorithms and data structures (HackerRank) | HackerRank 1–29 |
 
 ## Quick reference: the same thing in pandas, SQL and PySpark
 
