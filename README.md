@@ -7,10 +7,11 @@ Practice notebooks for live data exercises and online coding tests: several stru
 | File | What it is | Time |
 |---|---|---|
 | `01_farmabem_exercises.ipynb` | 71 exercises on a pharmacy-chain dataset, from remembering the commands (Level 0) to interview level (Level 5): pandas, SQL, data quality, XML/JSON, joins with imperfect matches, time series, features, APIs, SQL optimisation, code review, statistics, a small model, PySpark. Level 6, at the end, is an extra: Parquet and a full modelling workflow (train/test, cross-validation, random forest, leakage) | 9–14 h over several days |
-| `02_hackerrank_practice.ipynb` | 19 HackerRank-style problems with automatic tests (including large inputs with time limits) | 4–6 h |
+| `02_hackerrank_practice.ipynb` | 29 HackerRank-style problems with automatic tests (including large inputs with time limits). Part 2 (20–29) has long-statement problems in real HackerRank format | 7–9 h |
 | `03_mock_interview_60min.ipynb` | A full 60-minute mock on a different dataset (deliveries), with no checks, like the real thing | 1 h + 30 min review |
 | `04_real_apis.ipynb` | **Real public APIs** (needs internet): Brazilian holidays (BrasilAPI), geocoding and historical weather (Open-Meteo), and GitHub with pagination and rate limits. Enriches FarmaBem with real data | 2–3 h |
 | `05_pyspark_track.ipynb` | **Optional, after pandas and SQL.** 20 exercises redoing FarmaBem in PySpark: reading with schemas, the 9 cleaning rules, nested JSON and XML, broadcast and anti joins, pivot, window functions, Spark SQL, plans, caching, Parquet partitions, UDFs, and a short case. Results match the pandas answers | 4–5 h |
+| `06_data_structures.ipynb` | 20 problems on data structures, from building each one to using it under a time limit: stacks, queues, hash maps, linked lists, trees and BSTs, heaps, graphs (BFS, topological sort, Dijkstra), tries, union-find | 6–8 h |
 | `solutions/` | Solutions with **explanations** for every notebook. Open only after trying. | |
 | `data/`, `mock_data/` | The files the notebooks read | |
 
@@ -57,6 +58,7 @@ To send code **and outputs** at the end: run the notebook top to bottom (Kernel 
 | 5 | `04_real_apis.ipynb` (after Level 2 of FarmaBem) |
 | 6 (optional) | Level 6 of FarmaBem (Parquet and modelling), mainly for online coding tests |
 | 7 (optional) | `05_pyspark_track`, only once pandas and SQL feel easy |
+| Alongside 02 | `06_data_structures`, a few problems a day, together with the data structures chapter of `estudo/study_guide.pdf` |
 | Day before | The 60-minute mock, timed, then compare with its solutions |
 
 From Level 3 on, time yourself and **speak in English** as you work, as you will in the interview.
@@ -82,6 +84,7 @@ From Level 3 on, time yourself and **speak in English** as you work, as you will
 | Analysing and fixing existing code | 4.8 |
 | Performance and scale: vectorising, chunks, memory, PySpark, shuffles | 2.7, 4.12, 5.2, 5.5; `05_pyspark_track` S5 |
 | PySpark from reading to windows and Spark SQL | `05_pyspark_track` S0–S6 |
+| Data structures: stack, queue, hash map, linked list, tree/BST, heap, graph, trie, union-find | `06_data_structures` 1–20 |
 | Statistics (bootstrap confidence interval) | 4.11, 6.11 |
 | A simple model with a proper baseline and metric | 5.3, 6.7 |
 | Parquet: column and row filters, partitioned datasets, one loader for every format | 6.1–6.3 |

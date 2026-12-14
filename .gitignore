@@ -16,3 +16,6 @@ solutions/outputs/
 
 # macOS
 .DS_Store
+
+# Personal study material (not part of the repo)
+estudo/
