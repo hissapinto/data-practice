@@ -12,13 +12,13 @@ The notebooks keep their numbers (`01`…`08`), but they are grouped here by the
 |---|---|---|
 | `08_hackerrank_live.ipynb` | ★ **Start here.** 7 pandas questions in HackerRank format (complete a function, exact columns and order) and 9 SQL questions written in **MySQL**, run locally with `mysql(...)`. Covers cleaning a Brazilian-format CSV, nested JSON pages, XML, non-perfect matches, as-of joins, features without leakage, top-N with ties, pivots, running totals, retention, gaps and islands, and rewriting a slow query | 8–10 h |
 | `02_hackerrank_practice.ipynb` | 29 HackerRank-style problems with automatic tests (including large inputs with time limits). For this stage: the data problems 14, 18, 19, 28 and 29. The algorithmic ones (1–13, 15–17, 20–27) are foundations | 7–9 h |
-| `07_sql_optimisation.ipynb` | 12 exercises on making SQL fast on a 400,000-row SQLite database: reading query plans, indexes (composite, expression, covering), sargable filters, aggregating before joins, correlated subqueries, join duplicates, `NOT IN` and `NULL`, top-N, keyset pagination, and a long-statement dashboard query. The ideas are the same in MySQL | 3–4 h |
+| `07_sql_optimisation.ipynb` | 12 exercises, written in MySQL, on making SQL fast on a 400,000-row in-memory database: reading query plans, indexes (composite, functional, covering), sargable filters, aggregating before joins, correlated subqueries, join duplicates, `NOT IN` and `NULL`, top-N, keyset pagination, and a long-statement dashboard query | 3–4 h |
 
 **Stage 2 · Practical skills hour (60 minutes in Jupyter, several files, explain as you go)**
 
 | File | What it is | Time |
 |---|---|---|
-| `01_farmabem_exercises.ipynb` | 71 exercises on a pharmacy-chain dataset, from remembering the commands (Level 0) to interview level (Level 5): pandas, SQL, data quality, XML/JSON, joins with imperfect matches, time series, features, APIs, SQL optimisation, code review, statistics, a small model, PySpark. Level 6, at the end, is an extra: Parquet and a full modelling workflow (train/test, cross-validation, random forest, leakage) | 9–14 h over several days |
+| `01_farmabem_exercises.ipynb` | 71 exercises on a pharmacy-chain dataset, from remembering the commands (Level 0) to interview level (Level 5): pandas, SQL (in MySQL), data quality, XML/JSON, joins with imperfect matches, time series, features, APIs, SQL optimisation, code review, statistics, a small model, PySpark. Level 6, at the end, is an extra: Parquet and a full modelling workflow (train/test, cross-validation, random forest, leakage) | 9–14 h over several days |
 | `03_mock_interview_60min.ipynb` | A full 60-minute mock on a different dataset (deliveries), with no checks, like the real thing | 1 h + 30 min review |
 | `04_real_apis.ipynb` | **Real public APIs** (needs internet): Brazilian holidays (BrasilAPI), geocoding and historical weather (Open-Meteo), and GitHub with pagination and rate limits. Enriches FarmaBem with real data | 2–3 h |
 
