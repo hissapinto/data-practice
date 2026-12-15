@@ -10,7 +10,7 @@ The notebooks keep their numbers (`01`…`08`), but they are grouped here by the
 
 | File | What it is | Time |
 |---|---|---|
-| `08_hackerrank_live.ipynb` | ★ **Start here.** 7 pandas questions in HackerRank format (complete a function, exact columns and order) and 9 SQL questions written in **MySQL**, run locally with `mysql(...)`. Covers cleaning a Brazilian-format CSV, nested JSON pages, XML, non-perfect matches, as-of joins, features without leakage, top-N with ties, pivots, running totals, retention, gaps and islands, and rewriting a slow query | 8–10 h |
+| `08_hackerrank_live.ipynb` | ★ **Start here.** 23 pandas questions in HackerRank format (complete a function, exact columns and order) and 21 SQL questions written in **MySQL**, run locally with `mysql(...)`. Long questions (a business story, several steps) alternate with short ones (a precise list of requirements). Covers cleaning a Brazilian-format CSV, nested JSON pages, XML, non-perfect matches, as-of joins, features without leakage, top-N with ties, pivots, running totals, retention, gaps and islands, and rewriting a slow query | 8–10 h |
 | `02_hackerrank_practice.ipynb` | 29 HackerRank-style problems with automatic tests (including large inputs with time limits). For this stage: the data problems 14, 18, 19, 28 and 29. The algorithmic ones (1–13, 15–17, 20–27) are foundations | 7–9 h |
 | `07_sql_optimisation.ipynb` | 12 exercises, written in MySQL, on making SQL fast on a 400,000-row in-memory database: reading query plans, indexes (composite, functional, covering), sargable filters, aggregating before joins, correlated subqueries, join duplicates, `NOT IN` and `NULL`, top-N, keyset pagination, and a long-statement dashboard query | 3–4 h |
 
@@ -72,8 +72,8 @@ Stage 1 comes first. `estudo/study_checklist.html` has the same order as a check
 
 | Order | Stage | Do |
 |---|---|---|
-| 1 | ★ 1 · pandas question | `08` P1–P7. 25–30 minutes each, explaining out loud in English |
-| 2 | ★ 1 · SQL question | `08` S1–S9, in MySQL |
+| 1 | ★ 1 · pandas question | `08` P1–P23. Long ones 25–30 minutes, short ones 10–15, explaining out loud in English |
+| 2 | ★ 1 · SQL question | `08` S1–S21, in MySQL |
 | 3 | ★ 1 · more of the same | `02` data problems 14, 18, 19, 28, 29 (write the SQL ones again in MySQL), then `07_sql_optimisation` |
 | 4 | ★ 1 · simulate | One pandas and one SQL question you haven't seen, 30 minutes each, talking the whole time |
 | 5 | 2 · data exploration and quality | `01` 1.1–1.8, 2.1–2.6, and 4.8 (analysing existing code) |
@@ -92,20 +92,20 @@ Time yourself and **speak in English** as you work: both stages are live.
 
 | Topic | Exercises |
 |---|---|
-| ★ Reading CSV, JSON, JSON Lines, XML, API-style nested JSON | 1.1–1.8, M1; P1–P3 |
+| ★ Reading CSV, JSON, JSON Lines, XML, API-style nested JSON | 1.1–1.8, M1; P1, P4, P7 |
 | Remembering pandas basics (select, filter, sort, new columns) | 0.1–0.8 |
 | Remembering SQL basics (SELECT, WHERE, GROUP BY, HAVING) | 0.9–0.12 |
 | ★ Data exploration and profiling | 2.1, 2.2, M1 |
-| ★ Data quality: duplicates, types, formats, missing values, outliers, inconsistencies between files | 2.2–2.6, 2.2b, M1–M2; P1 |
-| ★ Joining several DataFrames safely (`validate`, row counts) | 1.6, 2.3, 2.6, 3.1, 3.2, 4.5, M3; P3 |
-| ★ Non-perfect matches (normalising, fuzzy matching, nearest-time joins) | 4.4, 4.9, M5; P4, P5, S8 |
-| groupby, pivot, melt, ranking, shares | 3.1–3.5, 3.13; P7, S4 |
-| SQL joins, CTEs, window functions (ROW_NUMBER, LAG, running totals), CASE, anti-joins | 3.6–3.12, M4; S1–S7 |
-| Time series: monthly growth, weekdays, resampling, rolling windows, interval joins | 3.14, 4.1–4.3 |
-| Text and regular expressions | 3.15, HackerRank 15 |
-| ★ Feature engineering without leakage | 4.6, M7, HackerRank 29; P6 |
+| ★ Data quality: duplicates, types, formats, missing values, outliers, inconsistencies between files | 2.2–2.6, 2.2b, M1–M2; P1, P3, P22 |
+| ★ Joining several DataFrames safely (`validate`, row counts) | 1.6, 2.3, 2.6, 3.1, 3.2, 4.5, M3; P2, P6, P7 |
+| ★ Non-perfect matches (normalising, fuzzy matching, nearest-time joins) | 4.4, 4.9, M5; P11, P14, S20 |
+| groupby, pivot, melt, ranking, shares | 3.1–3.5, 3.13; P5, P8, P9, P12, P13, P20, P21; S9, S10 |
+| SQL joins, CTEs, window functions (ROW_NUMBER, LAG, running totals), CASE, anti-joins | 3.6–3.12, M4; S1–S19 |
+| Time series: monthly growth, weekdays, resampling, rolling windows, interval joins | 3.14, 4.1–4.3; P15–P17, P23; S12–S14 |
+| Text and regular expressions | 3.15, HackerRank 15; P10, P19; S2, S5 |
+| ★ Feature engineering without leakage | 4.6, M7, HackerRank 29; P18 |
 | ★ Working with APIs (pagination, retries, caching, JSON) | 1.8, 4.10 (simulated); A1–C2 in `04_real_apis` (real) |
-| ★ Optimising SQL queries and reading query plans | 4.7; `07_sql_optimisation` 1–12; S9 |
+| ★ Optimising SQL queries and reading query plans | 4.7; `07_sql_optimisation` 1–12; S21 |
 | ★ Analysing and fixing existing code | 4.8 |
 | Performance and scale: vectorising, chunks, memory, PySpark, shuffles | 2.7, 4.12, 5.2, 5.5; `05_pyspark_track` S5 |
 | PySpark from reading to windows and Spark SQL | `05_pyspark_track` S0–S6 |
@@ -120,7 +120,7 @@ Time yourself and **speak in English** as you work: both stages are live.
 | Explaining the method and writing a recommendation | 5.1, M8 |
 | Charts and sending outputs | 5.4, M8 |
 | Algorithms and data structures (HackerRank) | HackerRank 1–13, 15–17, 20–27 |
-| ★ MySQL syntax (the dialect of online SQL tests) | S1–S9; table in the introduction of `08` |
+| ★ MySQL syntax (the dialect of online SQL tests) | S1–S21; table in the introduction of `08` |
 
 ## Quick reference: the same thing in pandas, SQL and PySpark
 
